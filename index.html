@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09070b" />
+    <meta
+      name="description"
+      content="A little garden, made just for you. An interactive floral gift."
+    />
+    <title>A little something for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="experience">
+      <canvas id="garden" aria-label="A 3D flower gift waiting to be opened"></canvas>
+
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="wordmark" aria-label="Ever in bloom">
+        <span class="wordmark__flower" aria-hidden="true">✳</span>
+        <span>EVER IN BLOOM</span>
+      </header>
+
+      <section class="intro" id="intro" aria-live="polite">
+        <p class="eyebrow" id="eyebrow">A GIFT, MADE WITH LOVE</p>
+        <h1 id="headline">Maybe they’re not real flowers…</h1>
+        <p class="subhead" id="subhead">But every petal was made with love, just for you.</p>
+        <button class="open-button" id="open-button" type="button">
+          <span>OPEN YOUR GIFT</span>
+          <span class="open-button__arrow" aria-hidden="true">↗</span>
+        </button>
+      </section>
+
+      <div class="opening-status" id="opening-status" role="status" aria-live="polite" hidden>
+        <span class="opening-status__sparkle" aria-hidden="true">✳</span>
+        <span id="opening-status-text">Your garden is beginning to bloom</span>
+      </div>
+
+      <div class="sound-note" id="sound-note" aria-hidden="true">
+        <span class="sound-note__line"></span>
+        A small garden, made with love
+        <span class="sound-note__line"></span>
+      </div>
+
+      <div class="replay" id="replay" hidden>
+        <span class="replay__sparkle" aria-hidden="true">✳</span>
+        MADE FOR YOU, ALWAYS
+        <button id="replay-button" type="button">GROW IT AGAIN <span aria-hidden="true">↗</span></button>
+      </div>
+
+      <div class="loading" id="loading" role="status">
+        <span class="loading__flower" aria-hidden="true">✳</span>
+        <span>Gathering something lovely</span>
+      </div>
+
+      <svg
+        class="emblem-engraving"
+        id="emblem-engraving"
+        viewBox="0 0 200 200"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <defs>
+          <path id="emblem-lettering-path" d="M 18 105 A 82 82 0 0 1 182 105" />
+        </defs>
+        <text>
+          <textPath href="#emblem-lettering-path" startOffset="50%">MADE WITH LOVE</textPath>
+        </text>
+      </svg>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
